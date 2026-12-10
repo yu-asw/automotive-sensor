@@ -16,6 +16,17 @@ Yeungnam University, Department of Automotive Software · 3rd-year major electiv
 
 Materials are updated as the course progresses. Questions: in class, or ask the instructor.
 
+## Automotive LiDAR and radar lectures
+
+The LiDAR lecture uses 61 core English slides plus a 32-slide deep-dive deck; the radar lecture uses 49 English slides. The links below download the files directly.
+
+| Lecture | Related course weeks | Downloads |
+|---|---|---|
+| Automotive LiDAR (6 hours) | 7–9 | [Slides PDF (61 slides)](lectures/lidar/slides.en.pdf?raw=true) · [Deep-dive PDF (32 slides)](lectures/lidar/slides-deepdive.en.pdf?raw=true) |
+| Automotive radar (3 hours) | 10–12 | [Slides PDF (49 slides)](lectures/radar/slides.en.pdf?raw=true) · [Explainer video: slide 24, beat frequency (MP4, 5 min, Korean narration)](lectures/radar/media/beat-frequency-explained.ko.mp4?raw=true) |
+
+Radar lecture outline: Part 0 background knowledge (radio waves, frequency and wavelength, phase, decibels, FFT) · Part 1 concepts and kinds · Part 2 how radar measures (Doppler, chirp, beat frequency, angle) · Part 3 devices and data processing (CFAR, point cloud, tracking) · Part 4 vehicle functions (ACC, AEB, TTC).
+
 ## ROS 2 Yocto lab
 
 Download and setup instructions: [labs/ros2-yocto](labs/ros2-yocto/README.md).
